@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/fitbazar/static/css/main.6d9c16a4.css",
+    "main.js": "/fitbazar/static/js/main.6556e826.js",
+    "static/js/453.43f43eac.chunk.js": "/fitbazar/static/js/453.43f43eac.chunk.js",
+    "index.html": "/fitbazar/index.html",
+    "main.6d9c16a4.css.map": "/fitbazar/static/css/main.6d9c16a4.css.map",
+    "main.6556e826.js.map": "/fitbazar/static/js/main.6556e826.js.map",
+    "453.43f43eac.chunk.js.map": "/fitbazar/static/js/453.43f43eac.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d9c16a4.css",
+    "static/js/main.6556e826.js"
+  ]
+}
